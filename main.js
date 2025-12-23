@@ -2,6 +2,7 @@ window.addEventListener("DOMContentLoaded", () => {
 
     console.log('hola');
     
+    //Inicio 2
     let turno = 'x';
     let gameOver = false;
     let ganadorAnterior = null;
