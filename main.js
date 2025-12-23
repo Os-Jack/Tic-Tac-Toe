@@ -1,5 +1,7 @@
 window.addEventListener("DOMContentLoaded", () => {
 
+    console.log('hola');
+    
     let turno = 'x';
     let gameOver = false;
     let ganadorAnterior = null;
@@ -10,6 +12,7 @@ window.addEventListener("DOMContentLoaded", () => {
     let whoWins = document.getElementById('whoWins');
     let chooseX = document.getElementById('selectX')
     let chooseO = document.getElementById('selectO')
+    // variable de combinacion
     const combinacionesGanadoras = [
         [0, 1, 2],
         [3, 4, 5],
