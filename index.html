@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gato</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <div class="containerPrincipal">
+        <div class="containerCaja">
+            <button class="caja" data-index="1"></button>
+            <button class="caja" data-index="2"></button>
+            <button class="caja" data-index="3"></button>
+            <button class="caja" data-index="4"></button>
+            <button class="caja" data-index="5"></button>
+            <button class="caja" data-index="6"></button>
+            <button class="caja" data-index="7"></button>
+            <button class="caja" data-index="8"></button>
+            <button class="caja" data-index="9"></button>
+        </div>
+    </div>
+
+    <dialog class="gameOverScreen" id="Modal">
+        <div id="borrar">
+            <p class="gameOverText">Game Over</p>
+            <p id="whoWins"></p>
+            <p class="gameOverInst"> click en la pantalla para reiniciar</p>
+        </div>
+    </dialog>
+
+    <dialog class="selectScreen" id="select">
+        <div class=containerSelect>
+            <h1>TIC TAC TOE</h1>
+            <h2>Escoge quien empieza</h2>
+            <div class="select">
+                <div id="selectX"></div>
+                <div id="selectO"></div>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

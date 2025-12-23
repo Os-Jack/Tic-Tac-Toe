@@ -1,0 +1,200 @@
+@font-face {
+    font-family: "Grinched20-0YKd";
+    src: url("images/Grinched20-0YKd.ttf");
+}
+
+p {
+    font-family: "Grinched20-0YKd";
+}
+
+body {
+    background-color: rgb(156, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    box-shadow: inset 0 0 0 4px yellow;
+}
+
+.selectScreen {
+    font-family: "Grinched20-0YKd";
+    font-size: 25px;
+    width: 450px;
+    height: 450px;
+    border-radius: 7%;
+    background-color: yellow;
+    border: 2px solid black;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.selectScreen[open] {
+    opacity: 1;
+}
+
+.selectScreen[open]::backdrop {
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.containerSelect {
+    color: green;
+    background-color: rgb(150, 0, 0);
+    border-radius: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.select {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+#selectX,
+#selectO {
+    width: 100px;
+    height: 100px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border: 2px solid black;
+    border-radius: 100%;
+    cursor: pointer;
+    transition: transform 0.2s;
+    background-color: rgb(150, 0, 0);
+}
+
+#selectX:hover,
+#selectO:hover {
+    border: 2px solid yellow;
+    background-color: yellow;
+    transform: scale(1.1);
+}
+
+#selectX {
+    background-image: url(images/Estrella.png);
+}
+
+#selectO {
+    background-image: url(images/Esfera.png);
+}
+
+.containerPrincipal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: green;
+    border-radius: 20%;
+    box-shadow: rgb(0, 0, 0) 0 25px 0px;
+    width: 700px;
+    height: 650px;
+    border: 5px solid yellow;
+}
+
+.containerCaja {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1em;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.caja {
+    background-color: rgb(10, 88, 0);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 100%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px;
+    border-radius: 20%;
+    box-shadow: rgb(0, 0, 0) 0 1px 0px;
+}
+
+.caja:hover{
+    transform: scale(1.1);
+}
+
+.caja.turnoO {
+    background-image: url(images/Esfera.png);
+    background-color: rgba(255, 0, 0, 0.308);
+}
+
+.caja.turnoX {
+    background-image: url(images/Estrella.png);
+    background-color: rgba(255, 255, 0, 0.308);
+}
+
+.gameOverScreen {
+    width: 450px;
+    height: 450px;
+    border-radius: 7%;
+    background-color: yellow;
+    border: 2px solid black;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.gameOverScreen[open] {
+    opacity: 1;
+}
+
+.gameOverScreen[open]::backdrop {
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+#borrar {
+    color: green;
+    background-color: rgb(150, 0, 0);
+    border-radius: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.gameOverText {
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    height: 50px;
+    padding: 20px;
+    padding-bottom: 40px;
+    border-radius: 100%;
+}
+
+.gameOverInst {
+    color: yellow;
+    font-size: 20px;
+}
+
+#whoWins {
+    font-size: 30px;
+}
+
+@media (max-width: 600px) {
+    body {
+        min-height: 100vh;
+    }
+
+    .containerPrincipal {
+        width: 350px;
+        height: 325px;
+    }
+
+    .caja {
+        padding: 30px;
+    }
+}
