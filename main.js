@@ -1,5 +1,7 @@
 window.addEventListener("DOMContentLoaded", () => {
 
+    //comentario dev
+
     let turno = 'x';
     let gameOver = false;
     let ganadorAnterior = null;
